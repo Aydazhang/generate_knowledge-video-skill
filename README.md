@@ -210,7 +210,7 @@ After generation, the output directory contains:
 
 ### Install as skill
 
-1. Download `knowledge-video.skill` from [Releases](../../releases)
+1. Download `knowledge-video.skill` 
 2. Drag it into QoderWork, or use the skill installer
 3. Done — just tell QoderWork "make a video about X"
 

@@ -2,7 +2,8 @@
 
 > AI 知识视频生成器 — 输入关键词，AI 自动输出完整视频
 
-一句话介绍：给它一个主题（比如"锂电池"、"PCB"、"机器人"），AI 自动调研、写文案、生成画面、配旁白、加字幕，输出一套完整视频。
+给它一个主题（比如"锂电池"、"PCB"、"机器人"），AI 自动调研（概念，标的介绍）、写文案、生成画面、配旁白、加字幕，输出一套完整投资介绍视频。
+可以嵌在网页内部做智能投资介绍，以供投资新手自行了解新的领域，或方便产品经理为客户快速介绍新概念标的。
 
 ---
 
@@ -142,7 +143,7 @@ python scripts/generate_video.py \
 
 如果你用 [QoderWork](https://qoder.com) 桌面版，可以直接安装为 skill：
 
-1. 从 [Releases](../../releases) 下载 `knowledge-video.skill`
+1.  下载 `knowledge-video.skill`
 2. 拖进 QoderWork 窗口
 3. 对 QoderWork 说"帮我做一个关于锂电池的视频"
 
@@ -175,7 +176,7 @@ A: 都行。只要能读文件、执行命令行命令的 Agent 都能用。Qode
 
 ```
 knowledge-video/
-  README.md              ← 技术文档（所有 agent 通用）
+  README.md              ← 技术文档（所有 agent 通用）（英文版）
   GITHUB_INTRO.md        ← 你正在看的这个文件
   knowledge-video.skill  ← QoderWork skill 安装包
   scripts/

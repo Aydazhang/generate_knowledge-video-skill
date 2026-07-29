@@ -343,8 +343,8 @@ A: Any agent that can read files and execute CLI commands works. QoderWork has t
 
 ```
 knowledge-video/
-  README.md              ← 技术文档（所有 agent 通用）（英文版）
-  GITHUB_INTRO.md        ← 你正在看的这个文件（中英双语）
+  README.md              ← 你正在看的这个文件（中英双语）
+  GITHUB_INTRO.md         ← 技术文档（所有 agent 通用）（英文版）
   knowledge-video.skill  ← QoderWork skill 安装包
   scripts/
     generate_video.py    ← 核心脚本（所有功能都在这里）
@@ -354,8 +354,8 @@ knowledge-video/
 
 ```
 knowledge-video/
-  README.md              ← Technical docs (for all agents, English)
-  GITHUB_INTRO.md        ← This file (bilingual)
+  README.md               ← This file (bilingual)
+  GITHUB_INTRO.md        ← Technical docs (for all agents, English)
   knowledge-video.skill  ← QoderWork skill package
   scripts/
     generate_video.py    ← Core script (all functionality)
